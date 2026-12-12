@@ -48,7 +48,7 @@
  ;; glitter carries them at.
  :deps {io.github.jlt-commons/glitter-core
         {:git/url "https://github.com/jlt-commons/glitter-core"
-         :git/tag "v0.1.0" :git/sha "4fba1ddb069be798adc1ef0c028e6e21a21ec9f3"}
+         :git/tag "v0.1.1" :git/sha "2c96fb195897701e262e5ebce734162b0c8388be"}
         io.github.jlt-commons/nexus-jolt
         {:git/url "https://github.com/jlt-commons/nexus-jolt"
          :git/tag "v0.1.0" :git/sha "18363987bed79f3ec98aaaf6c274cb01dfff88e7"}
@@ -57,7 +57,7 @@
          :git/tag "2.0.0" :git/sha "b6b12097ba973141fe87c1b4d6a27ddcce5d5929"}
         org.clojure/tools.logging
         {:git/url "https://github.com/jolt-lang/logging"
-         :git/tag "v0.0.2" :git/sha "ec6747e55583118d881faf4ab41e68d7e587ce4c"}}
+         :git/tag "v0.0.3" :git/sha "35b73131991336d6d008078016f2f87497fa713d"}}
 
  ;; Each runnable has its own alias with :main-opts (jolt's -M:alias form needs
  ;; main-opts). Tasks are thin wrappers so you can run `jolt counter`, etc.
