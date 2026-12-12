@@ -54,10 +54,10 @@
          :git/sha "18363987bed79f3ec98aaaf6c274cb01dfff88e7"}
         weavejester/hiccup
         {:git/url "https://github.com/weavejester/hiccup"
-         :git/sha "b6b12097ba973141fe87c1b4d6a27ddcce5d5929"}
+         :git/tag "2.0.0" :git/sha "b6b12097ba973141fe87c1b4d6a27ddcce5d5929"}
         org.clojure/tools.logging
         {:git/url "https://github.com/jolt-lang/logging"
-         :git/sha "ec6747e55583118d881faf4ab41e68d7e587ce4c"}}
+         :git/tag "v0.0.2" :git/sha "ec6747e55583118d881faf4ab41e68d7e587ce4c"}}
 
  ;; Each runnable has its own alias with :main-opts (jolt's -M:alias form needs
  ;; main-opts). Tasks are thin wrappers so you can run `jolt counter`, etc.
