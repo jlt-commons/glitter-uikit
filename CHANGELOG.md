@@ -5,11 +5,19 @@ Notable changes to glitter-uikit, newest first. The format follows
 one bullet per user-visible change, written as what a reader would notice
 rather than what a commit did.
 
-Nothing has been released yet, so there is a single `Unreleased` section.
+v0.1.0 is the first release.
 
 ## Unreleased
 
+## v0.1.0 - 2026-12-13
+
 ### Dependencies
+
+- **Every git dependency is pinned by tag as well as sha**: glitter-core
+  v0.1.1, nexus-jolt v0.1.0, hiccup 2.0.0 and `jolt-lang/logging` v0.0.3.
+  glitter-core v0.1.1 names the handler and the event when no dispatch
+  function is registered, and says to call `glitter.core/set-dispatch!`
+  before mounting.
 
 - **Dropped the GTK4/GLib requirement.** This renderer never called a
   single GTK function, but depending on the full `glitter` package
@@ -33,6 +41,10 @@ Nothing has been released yet, so there is a single `Unreleased` section.
   for the extraction this depends on.
 
 ### Documentation
+
+- **The README says what upstream glimmer-uikit is now**: glimmer's iOS
+  backend, with glimmer-appkit as the macOS counterpart. This port came from
+  its older AppKit code. (#9)
 
 - **Corrected stale licensing/attribution claims about upstream
   glimmer-uikit.** `README.md`, `NOTICE.md`, and
